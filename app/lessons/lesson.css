@@ -1,0 +1,61 @@
+.lesson-steps > :not(:first-child),
+.lesson-steps:has(.lesson-step:target) > .lesson-step:not(:target) { display: none; }
+.lesson-steps > .lesson-step:target { display: grid; }
+
+.lesson-step { display: grid; gap: 18px; scroll-margin-block-start: 12px; }
+.lesson-step:focus-visible { outline: 3px solid var(--glass-accent); outline-offset: 4px; }
+.lesson-step-header p { margin-bottom: 4px; color: #355052; font-weight: 650; }
+.lesson-step h3 { margin: 0; font-size: 1rem; }
+.lesson-pagination, .lesson-step-list ol { display: flex; flex-wrap: wrap; gap: 8px; }
+.lesson-step-list ol { margin: 0; padding: 0; list-style: none; }
+.lesson-step-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--glass-control);
+}
+.lesson-step-list a[aria-current="step"] {
+  border-color: var(--accent);
+  background: var(--glass-selection);
+  color: var(--glass-ink);
+  font-weight: 700;
+}
+
+.reference-page .lesson-flow li[aria-current="step"] {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+.lesson-case { background: #fff; }
+.lesson-latches { display: flex; justify-content: space-around; }
+.reference-page .lesson-latches span, .lesson-handle {
+  padding: 5px 10px;
+  border-radius: 5px;
+  background: #263c40;
+  color: #fff;
+}
+.lesson-handle { justify-self: center; }
+.lesson-roof { gap: 12px; }
+.lesson-roof > :first-child { justify-self: end; }
+.lesson-panel {
+  display: grid;
+  min-height: 100px;
+  place-items: center;
+  border: 3px solid #91cbb9;
+  border-radius: 5px;
+  background-color: #17353a;
+  background-image:
+    linear-gradient(90deg, #55747a 1px, transparent 1px),
+    linear-gradient(#55747a 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: #fff;
+  font-weight: 700;
+}
+.lesson-underside { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; }
+.lesson-underside > span { background: #e7f1ee; }
+.lesson-fitting-group { padding: 8px; border-radius: 4px; }

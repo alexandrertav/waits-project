@@ -1,0 +1,19 @@
+:root {
+  --glass-font: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --glass-tint: #f7faff;
+  --glass-ink: #172334;
+  --glass-muted: #3b4c62;
+  --glass-accent: #164482;
+  --glass-control: #f4f8ff;
+  --glass-selection: #dce8f8;
+  --glass-line: #c9d6e6;
+  --glass-radius: 22px;
+  --glass-rim: #ffffff70;
+  --glass-shadow: 0 8px 24px #22365420, inset 0 1px 1px #ffffffbf,
+    inset 0 -1px 2px #36557142;
+  --glass-highlight: linear-gradient(155deg, #ffffff29, transparent 28%);
+  --glass-workbench: radial-gradient(ellipse at 52% 43%, #fafcfe 5%, transparent 56%),
+    radial-gradient(ellipse at 0 8%, #aebfd7 0%, transparent 59%),
+    radial-gradient(ellipse at 100% 30%, #dad3e5 0%, transparent 56%),
+    radial-gradient(ellipse at 50% 100%, #b9c8e2 0%, transparent 47%), #e9eff7;
+}

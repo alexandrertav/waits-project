@@ -1,0 +1,6 @@
+/* The embedded phone is dedicated to calibration. */
+nav[aria-label="Interface do equipamento"],
+section[aria-labelledby="collection-heading"],
+details:has(.calibration-option-interactive) {
+  display: none;
+}

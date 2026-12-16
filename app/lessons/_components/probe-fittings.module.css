@@ -1,0 +1,6 @@
+.fittings { display: flex; align-items: start; justify-content: space-evenly; gap: 3px; min-height: 55px; }
+.fittings > i { width: 12px; border-radius: 4px; }
+.redSleeved { height: 34px; background: #9b2433; }
+.shortGray { height: 22px; background: #586a6d; }
+.black { height: 48px; background: #263c40; }
+.amber { height: 40px; background: #a86a25; }

@@ -1,0 +1,40 @@
+{
+  "name": "waits-explorer-prototype",
+  "version": "0.2.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:sender-device": "node --experimental-strip-types scripts/build-sender-device.mts",
+    "import:sender-panel": "npm run build:sender-device && node --experimental-strip-types scripts/import-sender-panel.mts",
+    "build:postcss-config": "tsc scripts/postcss.config.mts --module nodenext --target es2022 --skipLibCheck --newLine lf --outDir .",
+    "build:generated": "npm run build:postcss-config && npm run build:sender-device",
+    "prebuild": "npm run build:generated",
+    "predev": "npm run build:generated",
+    "dev": "next dev --hostname 127.0.0.1 --port 4174",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 4174",
+    "test": "playwright test",
+    "test:explorer": "playwright test",
+    "explorer:dev": "npm run dev",
+    "explorer:build": "npm run build",
+    "explorer:start": "npm start",
+    "typecheck": "next typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/three": "0.187.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3"
+  }
+}

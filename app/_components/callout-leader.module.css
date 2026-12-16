@@ -1,0 +1,2 @@
+.leader { position: absolute; pointer-events: none; left: var(--line-left); top: var(--line-top); width: var(--line-length); height: 2px; background: var(--glass-accent); transform-origin: left center; transform: rotate(var(--line-angle)); }
+.leader::after { content: ""; position: absolute; right: -3px; top: -3px; width: 8px; height: 8px; border-radius: 50%; background: inherit; box-shadow: inherit; }

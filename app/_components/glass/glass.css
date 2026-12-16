@@ -1,0 +1,64 @@
+@import './material.css';
+
+.eyebrow { font-size: 11px; font-weight: 750; letter-spacing: 0.14em; text-transform: uppercase; color: var(--glass-muted); }
+.inspection-panel {
+  isolation: isolate; border: 1px solid transparent; border-radius: var(--glass-radius);
+  color: var(--glass-ink); color-scheme: light;
+}
+.action {
+  display: inline-flex; min-height: 40px; align-items: center; padding: 5px 9px; border-radius: 7px;
+  background: var(--glass-control); color: var(--glass-ink); font-size: 13px; font-weight: 750; text-decoration: none;
+}
+.action:hover { background: var(--glass-selection); }
+
+.waits-glass-surface {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  color-scheme: light;
+  box-shadow: var(--glass-shadow) !important;
+  outline: 1px solid var(--glass-rim);
+  outline-offset: -1px;
+}
+
+.waits-glass-surface::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--glass-highlight);
+  content: '';
+}
+
+.waits-glass-icons [data-glass-tile] {
+  pointer-events: none;
+  box-shadow: inset 0 1px 0 #ffffff68, 0 1px 2px #172f4a21;
+}
+
+.waits-glass-icons [data-glass-face] { outline: none; }
+.waits-glass-icons [data-glass-face] > span { width: 100%; height: 100%; filter: none; }
+
+:is(.rail, [data-camera-controls], .river-intro, .inspection-panel) :is(button, a):focus-visible {
+  outline: 2px solid var(--glass-accent);
+  outline-offset: -2px;
+}
+
+@supports not (((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) and (color: color-mix(in srgb, black, white))) {
+  .waits-glass-surface { background: var(--glass-tint) !important; }
+  .waits-glass-icons [data-glass-tile] { background: var(--glass-control); }
+  .waits-glass-surface > span { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .waits-glass-surface { transition: none; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .waits-glass-surface {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .waits-glass-surface { background: var(--glass-tint) !important; }
+  .waits-glass-icons [data-glass-tile] { background: var(--glass-control); }
+  .waits-glass-surface > span { display: none; }
+}

@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body { margin: 0; color: var(--glass-ink); font-family: var(--glass-font); }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:focus-visible, a:focus-visible, canvas:focus-visible { outline: 3px solid var(--glass-accent); outline-offset: 3px; }

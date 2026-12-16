@@ -1,0 +1,3 @@
+# Match the byte-for-byte output of the TypeScript generators on every checkout.
+/postcss.config.mjs text eol=lf
+/public/sender-panel/device.js text eol=lf
